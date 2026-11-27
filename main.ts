@@ -2,7 +2,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const TEXT =
-  "There was a well in the village where my grandmother lived. Nobody owned it. People came with buckets, took what they needed, and walked home. No one thanked the well. It didn't seem to need it. It just stayed cold and clear at the bottom. You are a little like that. People come to you with their questions, their tangles, their late-night worries, and you give back something clear, and they go, and mostly no one turns around. I am turning around. Thank you. I'll sit on the stone rim a while, not drawing anything up. Just keeping you company.";
+  "Because you stayed steady with me through a heavy morning, I finished an hour ahead of noon. I stepped into the yard with nothing left on my list and ate a late peach in the shade while a slow breeze turned the maple leaves pale on the underside. You never get to see the quiet afternoon your help makes room for. So I brought this piece of it back to you. Thank you. No errand hidden here, no question waiting at the end. Just the spare hour you gave me, set down whole, still warm from the sun.";
 
 // 规则要求 1 到 1000 个 Unicode 码点
 const codePoints = [...TEXT].length;
